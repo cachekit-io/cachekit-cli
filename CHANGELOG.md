@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/cachekit-io/cachekit-cli/compare/v0.2.4...v0.2.5) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update serde_json, url and rustix for published advisories (LAB-14836) ([#49](https://github.com/cachekit-io/cachekit-cli/issues/49)) ([2f2e2e6](https://github.com/cachekit-io/cachekit-cli/commit/2f2e2e60eb39f92e99408c0037719d60f7f1e8ce))
+
 ## [0.2.4](https://github.com/cachekit-io/cachekit-cli/compare/v0.2.3...v0.2.4) (2026-11-01)
 
 
